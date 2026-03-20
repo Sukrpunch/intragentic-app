@@ -41,7 +41,7 @@ export default function SignIn() {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <h1 className="text-3xl font-bold mb-2">
-            Intra<span className="text-[#7c3aed]">gentic</span>
+            Intr<span className="text-[#7c3aed]">agentic</span>
           </h1>
           <p className="text-[#9491b4]">Sign in to your account</p>
         </div>

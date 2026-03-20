@@ -114,7 +114,7 @@ export default function Dashboard() {
       <div className="border-b border-[rgba(124,58,237,0.2)] bg-[#0f0f1a] px-6 py-4">
         <div className="max-w-6xl mx-auto flex items-center justify-between">
           <h1 className="text-2xl font-bold">
-            Intra<span className="text-[#7c3aed]">gentic</span>
+            Intr<span className="text-[#7c3aed]">agentic</span>
           </h1>
           <button
             onClick={async () => {

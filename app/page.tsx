@@ -39,7 +39,7 @@ export default function Home() {
       {/* NAV */}
       <nav className="fixed top-0 left-0 right-0 z-100 flex items-center justify-between px-8 h-16 bg-[rgba(8,8,15,0.85)] backdrop-blur-[12px] border-b border-[rgba(139,92,246,0.15)]">
         <a href="#" className="text-xl font-bold tracking-[-0.03em]">
-          Intra<span className="text-[#a78bfa]">gentic</span>
+          Intr<span className="text-[#a78bfa]">agentic</span>
         </a>
         <ul className="hidden md:flex gap-8 list-none">
           <li><a href="#pillars" className="text-[#9491b4] text-sm font-500 hover:text-[#f4f4f5] transition-colors">What We Do</a></li>
@@ -249,7 +249,7 @@ export default function Home() {
       {/* FOOTER */}
       <footer className="border-t border-[rgba(139,92,246,0.15)] px-6 py-8">
         <div className="max-w-4xl mx-auto flex flex-col items-center gap-3 text-center">
-          <div className="font-bold text-lg">Intra<span className="text-[#a78bfa]">gentic</span></div>
+          <div className="font-bold text-lg">Intr<span className="text-[#a78bfa]">agentic</span></div>
           <p className="text-xs text-[#5c5a7a]">© 2026 Intragentic. All rights reserved.</p>
           <p className="text-xs">
             <a href="mailto:mason@intragentic.com" className="text-[#5c5a7a] hover:text-[#a78bfa] transition-colors">mason@intragentic.com</a>
